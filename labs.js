@@ -4,7 +4,6 @@ const labs = [
   {
     id: 'codefreeze', title: 'CodeFreeze Lab', date: '2026-11-30', category: 'DFIR',
     path: 'CodeFreeze/CodeFreeze.md', tags: ['Windows', 'Git', 'DFIR'],
-    writeupRef: 'c2618d793d94d57b511b0b58c8987ea505b02c9f',
     summary: 'Dựng lại một ca xâm nhập mô phỏng trên Windows bằng lịch sử trình duyệt, event logs và dấu vết Git.',
     evidence: ['Windows and browser artifacts used to establish the incident timeline.', 'Git artifacts used to assess the impact on the developer workflow.']
   },

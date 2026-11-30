@@ -1,6 +1,6 @@
 # Blue Team Lab · HuyVjpPro1806
 
-This personal website brings together 13 labs from the [Blue_Team_Lab repository](https://github.com/HuyVjpPro1806/Blue_Team_Lab/tree/main/Lab). When you open a lab, the site loads its original Markdown write-up and displays the text, evidence screenshots, tables, code, and table of contents.
+This personal website brings together 14 labs from the [Blue_Team_Lab repository](https://github.com/HuyVjpPro1806/Blue_Team_Lab/tree/main/Lab). When you open a lab, the site loads its original Markdown write-up and displays the text, evidence screenshots, tables, code, and table of contents.
 
 ## Run locally
 
