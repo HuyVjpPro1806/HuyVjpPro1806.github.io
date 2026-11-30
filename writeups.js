@@ -132,6 +132,7 @@ function renderWriteup(markdown, lab, sourceUrl, parser, sanitizer) {
 async function fetchWriteup(lab) {
   const ref = lab.writeupRef ?? 'main';
   const source = new URL(`${rawLabRepository}/${encodeURIComponent(ref)}/Lab/${writeupPath(lab)}`);
+  if (lab.writeupVersion) source.searchParams.set('v', lab.writeupVersion);
   const response = fetch(source, { signal: AbortSignal.timeout(14000) }).then(result => {
     if (!result.ok) throw new Error(`Write-up request failed: ${result.status}`);
     return result.text();
