@@ -2,6 +2,12 @@ const labRepository = 'https://github.com/HuyVjpPro1806/Blue_Team_Lab';
 
 const labs = [
   {
+    id: 'codefreeze', title: 'CodeFreeze Lab', date: '2026-11-30', category: 'DFIR',
+    path: 'CodeFreeze/CodeFreeze.md', tags: ['Windows', 'Git', 'DFIR'],
+    summary: 'Dựng lại một ca xâm nhập mô phỏng trên Windows bằng lịch sử trình duyệt, event logs và dấu vết Git.',
+    evidence: ['Windows and browser artifacts used to establish the incident timeline.', 'Git artifacts used to assess the impact on the developer workflow.']
+  },
+  {
     id: 'tax-day-byovd', title: 'Tax Day – BYOVD', date: '2026-11-27', category: 'DFIR',
     path: 'Tax Day - BYOVD/Tax Day - BYOVD.md', tags: ['Sysmon', 'Windows', 'BYOVD'],
     summary: 'Dựng timeline một ca điều tra trên Windows, từ tệp tải xuống đến dấu vết Atera, driver và hoạt động của Microsoft Defender.',
